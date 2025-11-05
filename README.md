@@ -1,14 +1,13 @@
-# Whispering Salamander Beam
+# Geocache Scout
 
-**AI-Powered Source Validator** with Hugging Face Integration
+Harmless geocaching helper that validates clues and sources.
 
-A React + Vite application featuring serverless API integration with interchangeable LLM providers (Hugging Face & OpenAI) for intelligent content validation.
+A React + Vite application featuring serverless API integration with interchangeable AI providers (Hugging Face & OpenAI) for content validation.
 
 ## 🚀 Live Deployment
 
-- **Production**: https://whispering-salamander-beam-k4ivmyy6o-kirtis-projects-e4667d39.vercel.app
-- **GitHub**: https://github.com/stackconsult/whispering-salamander-beam
-- **Vercel Dashboard**: https://vercel.com/stackconsult/whispering-salamander-beam
+- Note: This repository is private. If you need access, ask the repository owner.
+- GitHub (private): https://github.com/stackconsult/geocache-scout
 
 ## 🎯 Features
 
@@ -85,13 +84,13 @@ OPENAI_MODEL=gpt-4o-mini
 curl https://your-app.vercel.app/api/health
 ```
 
-**Validate Content:**
+**Validate Content (example):**
 ```bash
 curl -X POST https://your-app.vercel.app/api/validate \
   -H "Content-Type: application/json" \
   -d '{
     "url": "https://example.com",
-    "query": "Does this page contain pricing information?"
+    "query": "Does this page contain geocache coordinates or clue hints?"
   }'
 ```
 
